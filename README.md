@@ -5,7 +5,9 @@ A study assistant that answers questions about university rules and shows the do
 University regulations are long, formal and spread over many PDFs. General chatbots don't know the local rules and tend to invent them. UniRAG searches the official documents, answers only from what it finds, and refuses when the answer isn't there.
 
 > **Q:** What is the maximum length of leave from classes?
+>
 > **A:** The maximum length of leave from classes is one year.
+>
 > **Source:** Study regulations 2026 (EN), page 25
 
 ## How it works
