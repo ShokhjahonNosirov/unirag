@@ -1,0 +1,16 @@
+# environment and caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# downloaded documents and generated artefacts
+data/raw/
+data/processed/
+index/
+
+# local only
+*.log
+proposal/
+.env

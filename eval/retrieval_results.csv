@@ -1,0 +1,9 @@
+chunks,mode,recall@5,mrr@10,median_s
+small,bm25,0.833,0.752,0.003
+small,dense,0.9,0.769,0.052
+small,hybrid,0.9,0.774,0.056
+small,hybrid_rerank,1.0,0.918,1.801
+large,bm25,0.9,0.759,0.002
+large,dense,0.933,0.856,0.048
+large,hybrid,1.0,0.825,0.047
+large,hybrid_rerank,1.0,0.907,3.421
